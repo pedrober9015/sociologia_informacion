@@ -1,0 +1,114 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+:root{
+    --backgroundColor: #020042;
+    --headerBacgrounColor: #060330;
+    --cardColor: #040625;
+}
+.banner{
+    width: 100%;
+    height: 100% ;
+    background-color: var(--backgroundColor);
+}
+.nav_section{
+    background-color: var(--headerBacgrounColor) ;
+    box-shadow: 5px 5px 10px rgb(0, 0, 80);
+}
+.title{
+    color: whitesmoke;
+    font-size: 2rem;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.container_general{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.container_title_page{
+    margin-top: 2rem;
+}
+.title_page{
+    color:whitesmoke;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    text-shadow: 2px 2px #09045e ;
+}
+
+.cards
+{
+    width: 80vh;
+    margin: 1rem;
+    padding: 1rem;
+    background-color: var(--headerBacgrounColor);
+    border-radius: 1rem;
+    color:whitesmoke;
+    box-shadow: 0px 0px 10px 5px #05065a;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+.foot_section{
+    margin-top: 2rem;
+    width: 100%;
+    height: 4rem;
+    background-color: var(--headerBacgrounColor);
+    box-shadow: 0px 0px 10px 8px #040a5ec0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 1.5rem;
+    padding-top: 1rem;
+}
+
+.card_title{
+    text-align: center;
+}
+.tabla{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-collapse: collapse;
+}
+
+.tabla, .tabla th, .tabla td {
+  border: 1px solid white;
+  padding: 1rem;
+}
+.boton_container{
+    margin: 1rem;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.boton{
+    padding: 1rem;
+    background-color: var(--cardColor);
+    color: whitesmoke;
+    border-radius: 1rem;
+    border: var(--cardColor);
+    box-shadow: 0px 0px 10px 5px #050f5a;
+    transition: transform 1s ease-out, background-color 1s ease;
+}
+.boton:hover{
+    transform: scale(1.1);
+    background-color: whitesmoke;
+    color: var(--cardColor);
+}
